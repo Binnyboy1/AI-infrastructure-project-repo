@@ -1,0 +1,5 @@
+{
+  "total_workers": 8,
+  "train_ms_per_trajectory": 95,
+  "update_every": 4
+}

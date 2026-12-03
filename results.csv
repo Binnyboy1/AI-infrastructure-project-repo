@@ -1,0 +1,14 @@
+experiment,trace,policy,freshness_weight,rollout_workers,trainer_workers,max_staleness,trajectories_s,generated_tokens_s,rollout_util,trainer_util,mean_queue_wait_ms,p95_rollout_ms,mean_policy_age,rejected_fraction
+P2_WORKLOAD,uniform,fifo,0.0,6,2,1,20.1309,2675.39,0.8717,0.9562,85.875,230.0,0.875,0.4444
+P2_WORKLOAD,uniform,lifo,0.0,6,2,1,20.0,2726.1538,0.8882,0.95,19.128,230.0,0.7436,0.4583
+P2_WORKLOAD,uniform,student,150.0,6,2,1,20.0,2726.1538,0.8882,0.95,39.897,230.0,0.641,0.4583
+P2_WORKLOAD,heavy_tail,fifo,0.0,6,2,1,19.2749,3238.6416,0.9272,0.9156,67.167,360.0,0.881,0.4167
+P2_WORKLOAD,heavy_tail,lifo,0.0,6,2,1,19.2749,3238.6416,0.9272,0.9156,28.357,360.0,0.8095,0.4167
+P2_WORKLOAD,heavy_tail,student,150.0,6,2,1,19.2749,3238.6416,0.9272,0.9156,55.833,360.0,0.8095,0.4167
+P2_WORKLOAD,bursty,fifo,0.0,6,2,1,19.6809,3225.0,0.9238,0.9348,84.189,250.0,0.8649,0.4861
+P2_WORKLOAD,bursty,lifo,0.0,6,2,1,19.4737,3191.0526,0.914,0.925,15.811,250.0,0.6757,0.4861
+P2_WORKLOAD,bursty,student,150.0,6,2,1,19.4737,3191.0526,0.914,0.925,52.568,250.0,0.6757,0.4861
+P2_ABLATION,heavy_tail,student_wf0,0,6,2,1,19.2749,3238.6416,0.9272,0.9156,67.167,360.0,0.881,0.4167
+P2_ABLATION,heavy_tail,student_wf50,50,6,2,1,19.2749,3238.6416,0.9272,0.9156,60.143,360.0,0.8333,0.4167
+P2_ABLATION,heavy_tail,student_wf150,150,6,2,1,19.2749,3238.6416,0.9272,0.9156,55.833,360.0,0.8095,0.4167
+P2_ABLATION,heavy_tail,student_wf500,500,6,2,1,19.2749,3238.6416,0.9272,0.9156,55.833,360.0,0.8095,0.4167
